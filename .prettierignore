@@ -1,0 +1,8 @@
+.agents/
+.next/
+node_modules/
+public/
+assets/
+docs/
+*.md
+pnpm-lock.yaml

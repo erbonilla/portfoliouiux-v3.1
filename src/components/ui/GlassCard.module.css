@@ -1,0 +1,7 @@
+.card {
+  background: color-mix(in srgb, var(--surface-bg-default), transparent 8%);
+  border: var(--stroke-width-default) solid var(--border-default);
+  border-radius: var(--radius-md);
+  color: var(--text-brand);
+  overflow: hidden;
+}

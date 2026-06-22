@@ -1,0 +1,37 @@
+.hero {
+  align-items: end;
+  display: grid;
+  min-height: 92svh;
+  padding: var(--space-3xl) var(--space-inset-xl);
+}
+
+.inner {
+  display: grid;
+  gap: var(--space-xl);
+  max-width: var(--container-max);
+}
+
+.inner h1 {
+  font-family: var(--font-family-heading);
+  font-size: clamp(4rem, 15vw, 13rem);
+  letter-spacing: 0;
+  line-height: 0.78;
+  margin: 0;
+  max-width: 10ch;
+  text-transform: uppercase;
+}
+
+.scanline {
+  font-size: clamp(0.9rem, 1.5vw, 1.15rem);
+  font-weight: 500;
+  line-height: 1.45;
+  margin: 0;
+  max-width: 72ch;
+  text-transform: uppercase;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}

@@ -1,0 +1,15 @@
+.intro {
+  align-items: end;
+  display: grid;
+  min-height: 38svh;
+  padding: var(--space-4xl) var(--space-inset-xl) var(--space-xl);
+}
+
+.intro p {
+  font-family: var(--font-family-heading);
+  font-size: clamp(2rem, 7vw, 6rem);
+  line-height: 0.9;
+  margin: 0;
+  max-width: 13ch;
+  text-transform: uppercase;
+}

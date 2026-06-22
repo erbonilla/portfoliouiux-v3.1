@@ -1,0 +1,33 @@
+.mvp {
+  border-block: var(--stroke-width-default) solid var(--text-on-brand);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-inline: var(--space-inset-xl);
+}
+
+.mvp p {
+  border-inline-end: var(--stroke-width-default) solid var(--text-on-brand);
+  font-family: var(--font-family-heading);
+  font-size: clamp(1.2rem, 2.4vw, 2.75rem);
+  line-height: 1;
+  margin: 0;
+  min-height: 12rem;
+  padding: var(--space-lg);
+  text-transform: uppercase;
+}
+
+.mvp p:last-child {
+  border-inline-end: 0;
+}
+
+@media (max-width: 760px) {
+  .mvp {
+    grid-template-columns: 1fr;
+  }
+
+  .mvp p {
+    border-block-end: var(--stroke-width-default) solid var(--text-on-brand);
+    border-inline-end: 0;
+    min-height: auto;
+  }
+}

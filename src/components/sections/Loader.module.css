@@ -1,0 +1,35 @@
+.loader,
+.done {
+  align-items: center;
+  background: var(--surface-bg-default);
+  color: var(--text-brand);
+  display: grid;
+  gap: var(--space-lg);
+  inset: 0;
+  justify-items: center;
+  position: fixed;
+  z-index: 10;
+}
+
+.loader {
+  transform: translateY(0);
+  transition: transform var(--duration-slower) var(--easing-emphasized);
+}
+
+.done {
+  pointer-events: none;
+  transform: translateY(-100%);
+  transition: transform var(--duration-slower) var(--easing-emphasized);
+}
+
+.mark {
+  font-family: var(--font-family-heading);
+  font-size: clamp(1.25rem, 4vw, 3rem);
+  text-transform: uppercase;
+}
+
+.rule {
+  background: var(--text-brand);
+  block-size: var(--stroke-width-default);
+  inline-size: min(22rem, 60vw);
+}

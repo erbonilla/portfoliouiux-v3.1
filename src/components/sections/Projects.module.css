@@ -1,0 +1,94 @@
+.projects {
+  display: grid;
+  gap: var(--space-2xl);
+  padding: var(--space-4xl) var(--space-inset-xl);
+}
+
+.projects h2 {
+  font-family: var(--font-family-heading);
+  font-size: clamp(3rem, 9vw, 8rem);
+  letter-spacing: 0;
+  line-height: 0.9;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.rows {
+  display: grid;
+  gap: var(--space-3xl);
+}
+
+.row {
+  border-block-start: var(--stroke-width-default) solid var(--text-on-brand);
+  display: grid;
+  gap: var(--space-xl);
+  grid-template-columns: minmax(0, 1.1fr) minmax(20rem, 0.9fr);
+  padding-block-start: var(--space-xl);
+}
+
+.row:nth-child(even) .media {
+  order: 2;
+}
+
+.media {
+  aspect-ratio: 16 / 10;
+  background: var(--surface-bg-default);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  position: relative;
+}
+
+.media :global(img),
+.media video {
+  aspect-ratio: 16 / 10;
+  block-size: 100%;
+  inline-size: 100%;
+  object-fit: cover;
+}
+
+.copy {
+  align-content: center;
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.copy p,
+.copy span {
+  margin: 0;
+}
+
+.copy p {
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.copy h3 {
+  font-family: var(--font-family-heading);
+  font-size: clamp(2.5rem, 5vw, 5.5rem);
+  line-height: 0.9;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.copy span {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  max-width: 36rem;
+}
+
+.chips,
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+@media (max-width: 860px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .row:nth-child(even) .media {
+    order: initial;
+  }
+}

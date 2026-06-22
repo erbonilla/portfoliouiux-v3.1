@@ -1,0 +1,11 @@
+.tag {
+  border: var(--stroke-width-default) solid currentColor;
+  border-radius: var(--radius-pill);
+  color: inherit;
+  display: inline-flex;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1;
+  padding: var(--space-xs) var(--space-sm);
+  text-transform: uppercase;
+}

@@ -1,0 +1,34 @@
+.contact {
+  align-content: end;
+  background: var(--surface-bg-default);
+  color: var(--text-brand);
+  display: grid;
+  gap: var(--space-xl);
+  min-height: 92svh;
+  min-width: 0;
+  padding: var(--space-4xl) var(--space-inset-xl);
+}
+
+.contact h2 {
+  font-family: var(--font-family-heading);
+  font-size: clamp(4rem, 13vw, 12rem);
+  letter-spacing: 0;
+  line-height: 0.78;
+  margin: 0;
+  max-width: 10ch;
+  overflow-wrap: anywhere;
+  text-transform: uppercase;
+}
+
+.contact p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  max-width: 100%;
+}
